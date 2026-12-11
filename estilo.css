@@ -1,0 +1,81 @@
+/* Estilos antiguos de la tarjeta de acceso. El índice actual usa los estilos de su propia ventana. */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body.login-page {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f3ebff;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 360px;
+    background-color: #eadcff;
+    border: 2px solid #c9aef7;
+    border-radius: 12px;
+    padding: 28px 24px;
+    box-shadow: 0 8px 24px rgba(110, 70, 165, 0.16);
+}
+
+.login-box h2 {
+    margin: 0 0 20px 0;
+    text-align: center;
+    color: #3d2266;
+}
+
+.login-box label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #3d2266;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border: 1px solid #b894f5;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-size: 14px;
+}
+
+.login-box input:focus {
+    outline: none;
+    border-color: #7c4dff;
+}
+
+.login-box button {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background-color: #8b5cf6;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background-color: #7440ed;
+}
+
+.error-msg {
+    background-color: #ffe4ea;
+    color: #9e0022;
+    padding: 8px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 14px;
+}
